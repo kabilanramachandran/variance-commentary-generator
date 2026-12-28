@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Budget Variance Commentary Generator (Sample AI-Assisted)
+"""Budget Variance Commentary Generator (Rule-Based Drafting Sample)
 
 SAMPLE / SYNTHETIC PORTFOLIO PROJECT — all data is invented for demonstration.
 No real clients, employers, transactions or results are represented.
@@ -26,7 +26,7 @@ def load_data() -> pd.DataFrame:
 def write_outputs(metrics: dict, summary: pd.DataFrame, notes: list) -> None:
     out = BASE / "outputs"
     out.mkdir(exist_ok=True)
-    lines = ["# Results — Budget Variance Commentary Generator (Sample AI-Assisted)", "",
+    lines = ["# Results — Budget Variance Commentary Generator (Rule-Based Drafting Sample)", "",
              "> SAMPLE / SYNTHETIC DATA — computed by running the code on the",
              "> invented dataset in `data/sample_data.csv`. Not real company results.", "",
              "## Headline metrics", ""]

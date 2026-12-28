@@ -1,4 +1,4 @@
-# Results — Budget Variance Commentary Generator (Sample AI-Assisted)
+# Results — Budget Variance Commentary Generator (Rule-Based Drafting Sample)
 
 > SAMPLE / SYNTHETIC DATA — computed by running the code on the
 > invented dataset in `data/sample_data.csv`. Not real company results.
